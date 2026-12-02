@@ -13,7 +13,7 @@ const DATA = {
     role: 'Mobile & Full-Stack Developer',
     loc: 'Biaqout, Lebanon · Remote',
     bio: 'Building performant, beautiful experiences across Flutter, React Native & Angular — from app stores to production web, for users at scale.',
-    bio2: 'Led the migration of Lebanon’s top news apps to Flutter, keeping them online 24/7 for thousands of users during national instability. Currently building mobile experiences end to end at Adrea.',
+    bio2: 'Led the migration of Lebanon’s top news apps to Flutter, keeping them online 24/7 for thousands of users during national instability. Currently building a Flutter desktop suite from scratch at SoftMind to replace legacy ERP software.',
     stats: [['5+', 'YEARS EXPERIENCE'], ['15+', 'APPS SHIPPED'], ['1M+', 'APP INSTALLS']],
   },
   skills: [
@@ -23,6 +23,15 @@ const DATA = {
     { name: 'EDUCATION', items: 'BS Computer Science — Arab Open University, Antelias · 2017–2020' },
   ],
   xp: [
+    {
+      co: 'SoftMind', role: 'Frontend Developer', date: 'Jul 2026 — Present', loc: 'Jal el Dib', now: true,
+      points: [
+        'Sole developer of a new Flutter desktop suite replacing the company’s legacy PowerBuilder ERP products; the first app, a performance-focused accounting app, is ahead of schedule for its end-of-2026 release.',
+        'Designed the Flutter architecture with shared components across apps via Git submodules.',
+        'Set up GitHub Actions release pipelines and Sentry crash monitoring, and built a backup tool for S3-stored attachment files.',
+      ],
+      tags: 'Flutter · Desktop · ERP · GitHub Actions · Sentry',
+    },
     {
       co: 'Adrea', role: 'Mobile Developer', date: 'Jan 2025 — Present', loc: 'Remote · Contract', now: true,
       points: [
@@ -2041,7 +2050,7 @@ const CMDS = {
   Building performant, beautiful experiences since 2021.
   Led migration of Al Jadeed & Lebanon 24 to Flutter —
   maintaining 24/7 uptime for <span class="tok">thousands of users</span> during national instability.
-  Currently building mobile experiences end to end at Adrea.`,
+  Currently building a Flutter desktop ERP suite at SoftMind.`,
 
   skills: () =>
 `<span class="th">Stack</span>
@@ -2059,6 +2068,7 @@ const CMDS = {
 
   experience: () =>
 `<span class="th">Work History</span>
+  <span class="tk">SoftMind</span>       Frontend Dev       <span class="tok">Jul 2026 – Now</span>
   <span class="tk">Adrea</span>          Mobile Developer   <span class="tok">Jan 2025 – Now</span>
   <span class="tk">DomainAgents</span>   Full Stack Dev     <span class="tok">Nov 2024 – Apr 2026</span>
   <span class="tk">Softimpact</span>     Mobile Developer   Jan 2023 – Nov 2024
