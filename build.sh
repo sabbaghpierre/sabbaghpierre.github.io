@@ -2,8 +2,8 @@
 # Build resume PDF, picking the largest base font size that still fits one A4 page.
 set -euo pipefail
 DIR="$(cd "$(dirname "$0")" && pwd)"
-SRC="$DIR/resume_source.html"
-OUT="$DIR/resume.pdf"
+SRC="${1:-$DIR/resume_source.html}"
+OUT="${2:-$DIR/resume.pdf}"
 
 if [ -n "${CHROME:-}" ]; then :
 elif [ -x "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" ]; then
